@@ -8,7 +8,7 @@ const Profile = () => {
   useEffect(() => {
     const fetchProfile = async () => {
       try {
-        const response = await axios.get("http://localhost:3000/profile", {
+        const response = await axios.get("http://localhost:5001/profile", {
           withCredentials: true,
         });
         setUser(response.data);
@@ -29,7 +29,7 @@ const Profile = () => {
         <img
           src={user.picture}
           alt={user.name}
-          style={{ width: 80, borderRadius: "50" }}
+          style={{ width: 80, borderRadius: "50%" }}
         />
       )}
     </div>
